@@ -1,4 +1,4 @@
- [Hits](https://hits.sh/github.com/S9okeishere.svg?style=plastic&label=Nulls&extraCount=3000&color=0c0b0e&labelColor=09050d&logo=slug)](https://hits.sh/github.com/S9okeishere/)
+[![Hits](https://hits.sh/github.com/S9okeishere.svg?style=plastic&label=YeosMs&extraCount=3000&color=ea8110&labelColor=000000)](https://hits.sh/github.com/S9okeishere/)
 
 <p align="center"> HIHIH! Decoy my tree pslspslspsl!!!! CLICK THE TREE==>>>>>> <a href="https://decomytree.net/t/QALsC8">🌲 </a>
 
