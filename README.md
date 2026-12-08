@@ -1,3 +1,6 @@
+<div align="center">
+
+
 [![Hits](https://hits.sh/github.com/S9okeishere.svg?style=plastic&label=YeosMs&extraCount=3000&color=ea8110&labelColor=000000)](https://hits.sh/github.com/S9okeishere/)
 
 <p align="center"> HIHIH! Decoy my tree pslspslspsl!!!! CLICK THE TREE==>>>>>> <a href="https://decomytree.net/t/QALsC8">🌲 </a>
